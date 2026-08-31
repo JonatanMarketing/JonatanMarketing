@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Jonatan Mariscal Barrios | Marketing Digital, SEO/SEM y Social Media en Madrid</title>
+
+    <!-- SEO -->
+    <meta name="description" content="Portfolio de Jonatan Mariscal Barrios, Técnico Superior en Marketing y Publicidad en Madrid (nota media 9,77). Estrategia de marca, Social Media Management, SEO/SEM, Community Manager y workflows con IA aplicados a resultados reales.">
+    <meta name="keywords" content="marketing digital Madrid, community manager, SEO SEM, social media management, branding, visual merchandising, portfolio marketing junior, marketing con IA">
+    <meta name="author" content="Jonatan Mariscal Barrios">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://jonatanmarketing.github.io/">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="profile">
+    <meta property="og:title" content="Jonatan Mariscal Barrios | Marketing Digital, SEO/SEM y Social Media">
+    <meta property="og:description" content="Estrategia de marca, Social Media, SEO/SEM y contenido potenciado con IA. Descubre mis proyectos destacados y mi trayectoria en marketing digital.">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:url" content="https://jonatanmarketing.github.io/">
+    <meta property="og:image" content="https://jonatanmarketing.github.io/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:site_name" content="Jonatan Mariscal Barrios — Portfolio">
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Jonatan Mariscal Barrios | Marketing Digital, SEO/SEM y Social Media">
+    <meta name="twitter:description" content="Estrategia de marca, Social Media, SEO/SEM y contenido potenciado con IA.">
+    <meta name="twitter:image" content="https://jonatanmarketing.github.io/og-image.jpg">
+
+    <meta name="theme-color" content="#050608">
+
+    <!-- Datos estructurados (Google Rich Results) -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Jonatan Mariscal Barrios",
+        "jobTitle": "Especialista en Marketing Digital",
+        "description": "Técnico Superior en Marketing y Publicidad especializado en SEO/SEM, Social Media Management y marketing con IA.",
+        "url": "https://jonatanmarketing.github.io/",
+        "image": "https://jonatanmarketing.github.io/og-image.jpg",
+        "email": "mailto:jonathan.barrios_@outlook.es",
+        "address": {
+            "@type": "PostalAddress",
+            "addressRegion": "Comunidad de Madrid",
+            "addressCountry": "ES"
+        },
+        "sameAs": [
+            "https://www.linkedin.com/in/jonatanmariscalbarrios"
+        ],
+        "knowsAbout": ["Marketing Digital", "SEO", "SEM", "Social Media Management", "Community Manager", "Visual Merchandising", "Inteligencia Artificial aplicada al marketing"]
+    }
+    </script>
+
+    <!-- Fuentes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+
+    <!-- Favicon (isotipo propio) -->
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="favicon.svg">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+    <noscript>
+        <style>.revelar { opacity: 1 !important; transform: none !important; }</style>
+    </noscript>
+</head>
+
+<body>
+
+    <div class="barra-progreso" id="barra-progreso"></div>
+
+
+    <!-- ================================================================
+         FONDO ANIMADO
+         ================================================================ -->
+
+    <div class="fondo-animado-orbes" aria-hidden="true"></div>
+    <div class="foco-cursor" aria-hidden="true"></div>
+
+
+    <!-- ================================================================
+         NAVEGACIÓN
+         ================================================================ -->
+
+    <header>
+        <nav class="navegacion" aria-label="Navegación principal">
+
+            <!-- Izquierda: Buscador -->
+            <div class="bloque-nav-izq">
+
+                <div class="contenedor-busqueda">
+
+                    <label for="buscador" class="visualmente-oculto">Buscar proyectos por palabra clave</label>
+
+                    <svg
+                        class="icono-buscar"
+                        aria-hidden="true"
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="16"
+                        height="16"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                    >
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+
+                    <input
+                        type="text"
+                        id="buscador"
+                        placeholder="Buscar (ej: SEO, Canva...)"
+                        autocomplete="off"
+                        oninput="filtrarContenido()"
+                    >
+
+                </div>
+
+            </div>
+
+
+            <!-- Centro: Nombre — la "J" se resalta en verde en vez de
+                 usar un icono aparte, para que pese lo mismo que el
+                 resto de la tipografía Syne en negrita -->
+            <div class="bloque-nav-centro">
+                <a href="#inicio" class="marca" aria-label="Ir al inicio, Jonatan Mariscal Barrios">
+                    <span class="logo"><span class="logo-acento">J</span>onatan Mariscal Barrios</span>
+                </a>
+            </div>
+
+
+            <!-- Derecha: Navegación -->
+            <div class="bloque-nav-der">
+
+                <ul class="menu">
+
+                    <li>
+                        <a href="#sobre-mi">Sobre mí</a>
+                    </li>
+
+                    <li>
+                        <a href="#proyectos">Proyectos</a>
+                    </li>
+
+                    <li class="item-icono">
+                        <a
+                            href="#contacto"
+                            title="Ir al formulario de contacto"
+                            aria-label="Ir al formulario de contacto"
+                            class="icono-contacto"
+                        >
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                        </a>
+                    </li>
+
+                    <li class="item-icono">
+                        <a
+                            href="https://www.linkedin.com/in/jonatanmariscalbarrios"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            title="Ver perfil de LinkedIn"
+                            aria-label="Ver perfil de LinkedIn (se abre en una pestaña nueva)"
+                            class="icono-contacto icono-linkedin"
+                        >
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                                <rect x="2" y="9" width="4" height="12"></rect>
+                                <circle cx="4" cy="4" r="2"></circle>
+                            </svg>
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- ================================================================
+             HERO
+             ================================================================ -->
+
+        <section id="inicio" class="hero">
+
+            <span class="hero-etiqueta">MARKETING DIGITAL · SEO/SEM · SOCIAL MEDIA · IA</span>
+
+            <h1 class="titulo-animado">
+                CONVIERTO IDEAS EN MARCAS,<br>
+                CONTENIDO Y RESULTADOS.
+            </h1>
+
+            <p class="subtitulo-animado">
+                Técnico Superior en Marketing y Publicidad especializado en SEO/SEM,
+                Social Media Management y marketing con IA. Estrategias y contenido
+                que conectan con las personas y se traducen en resultados medibles.
+            </p>
+
+            <div class="hero-botones">
+                <a href="#proyectos" class="btn btn-animado">Ver mis proyectos →</a>
+                <a href="#contacto" class="btn btn-secundario btn-animado">Hablemos →</a>
+            </div>
+
+            <dl class="hero-stats">
+                <div class="stat-item">
+                    <dt class="stat-numero" data-count-to="9.77" data-decimales="2">0</dt>
+                    <dd>Nota media CFGS Marketing y Publicidad</dd>
+                </div>
+                <div class="stat-item">
+                    <dt class="stat-numero" data-count-to="9.75" data-decimales="2">0</dt>
+                    <dd>Nota media Visual Merchandising</dd>
+                </div>
+                <div class="stat-item">
+                    <dt class="stat-numero" data-count-to="7" data-prefijo="+">0</dt>
+                    <dd>Años liderando equipos</dd>
+                </div>
+                <div class="stat-item">
+                    <dt class="stat-numero" data-count-to="20" data-prefijo="+">0</dt>
+                    <dd>Cursos y certificaciones (IA, SEO, Social...)</dd>
+                </div>
+            </dl>
+
+            <a href="#sobre-mi" class="hero-scroll">
+                <span>SCROLL PARA DESCUBRIR</span>
+                <span class="hero-flecha" aria-hidden="true">↓</span>
+            </a>
+
+        </section>
+
+
+        <!-- ================================================================
+             SOBRE MÍ
+             ================================================================ -->
+
+        <section id="sobre-mi" class="seccion">
+
+            <h2>Sobre mí</h2>
+
+            <div class="tarjeta-sobre-mi revelar">
+
+                <p>
+                    <strong>Técnico Superior en Marketing y Publicidad</strong>
+                    graduado con una calificación media de
+                    <strong>9,77</strong> y Mención de Excelencia Académica
+                    (CES Juan Pablo II). Mi perfil combina la creatividad en diseño
+                    y edición de contenido visual con una visión estratégica enfocada
+                    al crecimiento de marca y la conversión.
+                </p>
+
+                <p>
+                    Aporto experiencia en departamentos de marketing digital y más
+                    de 7 años coordinando y liderando equipos. Destaco por mi dominio
+                    en <strong>Social Media Management, SEO/SEM, Copywriting y Visual
+                    Merchandising</strong>, integrando herramientas de
+                    <strong>Inteligencia Artificial (Microsoft Copilot, Prompt
+                    Engineering)</strong> para optimizar flujos de trabajo y
+                    maximizar resultados.
+                </p>
+
+                <p>
+                    Lo he aplicado en un entorno real durante mis prácticas en
+                    <strong>Deisoft</strong>, gestionando redes sociales, apoyando en
+                    SEO/SEM y creando piezas de marketing para clientes reales del
+                    sector hostelero. No busco solo un puesto: busco un equipo donde
+                    aportar desde el primer día, con autonomía, capacidad analítica y
+                    la agilidad de saber dirigir herramientas de IA sin necesidad de
+                    programar —esta misma web, pensada y dirigida por mí de principio
+                    a fin con prompts, es la prueba de ello.
+                </p>
+
+                <div class="bloque-resumen-skills">
+
+                    <p>
+                        <strong>Especialidades:</strong>
+                        Marketing Digital | Estrategia Social Media |
+                        Edición Audiovisual (CapCut, Lightroom, Canva) |
+                        Visual Merchandising | Retail.
+                    </p>
+
+                    <p>
+                        <strong>Herramientas:</strong>
+                        Metricool | Meta Business Suite | Google Analytics |
+                        Search Console | Mailchimp | Canva | Office 365.
+                    </p>
+
+                    <p>
+                        <strong>Idiomas & Certificaciones:</strong>
+                        Español (Nativo) | Inglés B2 (Trinity College London) |
+                        Alemán A1 | SEO/SEM | Community Manager | AI Workflows.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================================================================
+             PROYECTOS
+             ================================================================ -->
+
+        <section id="proyectos" class="seccion">
+
+            <h2>Proyectos Destacados</h2>
+
+            <div class="tarjetas-proyectos" id="contenedor-proyectos">
+
+                <!-- Proyecto Atenea -->
+                <a href="proyecto-atenea.html" class="tarjeta-enlace revelar">
+                    <article class="tarjeta">
+                        <h3>Agencia Deportiva Atenea</h3>
+                        <p>
+                            <strong>Estrategia & Branding Deportivo (TFG):</strong>
+                            Desarrollo integral del modelo de negocio B2B/B2C
+                            enfocado en potenciar la marca personal de atletas
+                            olímpicos y paralímpicos.
+                        </p>
+                        <ul class="lista-detalles">
+                            <li>Plan de Marketing, Análisis DAFO y Business Model Canvas.</li>
+                            <li>Estrategia de captación de patrocinios y planes de medios en redes sociales.</li>
+                            <li>Manual de Identidad Visual Corporativa y propuestas de eventos.</li>
+                        </ul>
+                        <div class="etiquetas">
+                            <span class="tag">Plan de Marketing</span>
+                            <span class="tag">Branding B2B/B2C</span>
+                            <span class="tag">Patrocinios</span>
+                        </div>
+                        <span class="mas-info">Ver proyecto al detalle <span class="flecha" aria-hidden="true">→</span></span>
+                    </article>
+                </a>
+
+                <!-- Proyecto Redes -->
+                <a href="proyecto-redes.html" class="tarjeta-enlace revelar">
+                    <article class="tarjeta">
+                        <h3>Redes Sociales & Creación de Vídeo</h3>
+                        <p>
+                            <strong>Social Media & Vídeo:</strong>
+                            Planificación estratégica de publicaciones y edición de
+                            vídeo para TikTok, Instagram y LinkedIn.
+                        </p>
+                        <ul class="lista-detalles">
+                            <li>Vídeos reales editados y publicados en TikTok, incrustados con reproductor nativo.</li>
+                            <li>Diseño visual de piezas promocionales y gráficos (Canva & Lightroom).</li>
+                            <li>Optimización de copy y calendario editorial para redes sociales.</li>
+                        </ul>
+                        <div class="etiquetas">
+                            <span class="tag">Social Media</span>
+                            <span class="tag">Edición de Vídeo</span>
+                            <span class="tag">TikTok</span>
+                        </div>
+                        <span class="mas-info">Ver proyecto al detalle <span class="flecha" aria-hidden="true">→</span></span>
+                    </article>
+                </a>
+
+                <!-- Proyecto Deisoft -->
+                <a href="proyecto-deisoft.html" class="tarjeta-enlace revelar">
+                    <article class="tarjeta">
+                        <h3>Prácticas en Deisoft</h3>
+                        <p>
+                            <strong>Marketing Trainee:</strong>
+                            Diseño de campañas publicitarias reales para un fabricante
+                            de TPV, con apoyo en SEO/SEM e investigación de mercado.
+                        </p>
+                        <ul class="lista-detalles">
+                            <li>9 piezas de publicidad real: folletos, posts y anuncios para hostelería.</li>
+                            <li>Estudio comparativo de precios de la competencia (impresoras, CPUs, cajones).</li>
+                            <li>Análisis de alcance en redes frente al competidor principal del sector.</li>
+                        </ul>
+                        <div class="etiquetas">
+                            <span class="tag">Diseño Publicitario</span>
+                            <span class="tag">SEO/SEM</span>
+                            <span class="tag">Investigación de Mercado</span>
+                        </div>
+                        <span class="mas-info">Ver proyecto al detalle <span class="flecha" aria-hidden="true">→</span></span>
+                    </article>
+                </a>
+
+                <!-- Proyecto Formación -->
+                <a href="proyecto-formacion.html" class="tarjeta-enlace revelar">
+                    <article class="tarjeta">
+                        <h3>Actividades del Grado Superior</h3>
+                        <p>
+                            <strong>Comunicación Visual:</strong>
+                            Selección de trabajos académicos que convierten contenido
+                            denso en piezas visuales claras y directas.
+                        </p>
+                        <ul class="lista-detalles">
+                            <li>Cartel de organización de evento (RRPP) y 3 infografías: creatividad, normativa legal y constitución de empresa.</li>
+                            <li>Diseño completo de una campaña de email marketing en Mailchimp.</li>
+                            <li>Mapa mental de organización de contenido técnico complejo.</li>
+                        </ul>
+                        <div class="etiquetas">
+                            <span class="tag">Infografías</span>
+                            <span class="tag">Email Marketing</span>
+                            <span class="tag">Comunicación Visual</span>
+                        </div>
+                        <span class="mas-info">Ver proyecto al detalle <span class="flecha" aria-hidden="true">→</span></span>
+                    </article>
+                </a>
+
+                <!-- Proyecto Merchandising -->
+                <a href="proyecto-merchandising.html" class="tarjeta-enlace revelar">
+                    <article class="tarjeta">
+                        <h3>Implantación & Visual Merchandising</h3>
+                        <p>
+                            <strong>Espacios Comerciales & Retail:</strong>
+                            Optimización de la experiencia del cliente y disposición
+                            estratégica en punto de venta.
+                        </p>
+                        <ul class="lista-detalles">
+                            <li>Diseño de distribución de espacios comerciales y circulación.</li>
+                            <li>Técnicas de animación comercial y escaparatismo.</li>
+                            <li>Presentación atractiva de producto para maximizar ventas.</li>
+                        </ul>
+                        <div class="etiquetas">
+                            <span class="tag">Visual Merchandising</span>
+                            <span class="tag">Retail</span>
+                            <span class="tag">Punto de Venta</span>
+                        </div>
+                        <span class="mas-info">Ver proyecto al detalle <span class="flecha" aria-hidden="true">→</span></span>
+                    </article>
+                </a>
+
+                <!-- Proyecto IA -->
+                <a href="proyecto-ia.html" class="tarjeta-enlace revelar">
+                    <article class="tarjeta">
+                        <h3>Esta Web es el Proyecto: IA Aplicada</h3>
+                        <p>
+                            <strong>Prueba en vivo, no una demo:</strong>
+                            este portfolio entero lo dirigí con IA a base de prompts —sin
+                            escribir código— cuidando marca, SEO, velocidad y contenido real.
+                        </p>
+                        <ul class="lista-detalles">
+                            <li>Dirección completa del proyecto: identidad de marca, estructura, SEO y optimización de imágenes, pedidos y revisados por mí en cada detalle.</li>
+                            <li>Formulario de contacto funcional y protección de datos de terceros en piezas reales de mis prácticas.</li>
+                            <li>+20 cursos y certificaciones en IA generativa y Microsoft Copilot que sostienen este nivel de ejecución.</li>
+                        </ul>
+                        <div class="etiquetas">
+                            <span class="tag">Dirección de Proyectos con IA</span>
+                            <span class="tag">Prompt Engineering</span>
+                            <span class="tag">Optimización SEO</span>
+                        </div>
+                        <span class="mas-info">Ver proyecto al detalle <span class="flecha" aria-hidden="true">→</span></span>
+                    </article>
+                </a>
+
+            </div>
+
+            <p class="mensaje-sin-resultados" id="mensaje-sin-resultados" hidden>
+                No hay proyectos que coincidan con tu búsqueda. Prueba con otra palabra clave.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================================================================
+         CONTACTO
+         ================================================================ -->
+
+    <footer id="contacto" class="seccion seccion-contacto revelar">
+
+        <h2>¿Hablamos?</h2>
+
+        <p class="texto-contacto">
+            Actualmente en búsqueda activa de empleo. Abierto a incorporarme
+            a departamentos de marketing, agencias o equipos de comunicación.
+        </p>
+
+        <form id="formulario-contacto" class="formulario-contacto">
+            <input type="hidden" name="_subject" value="Nuevo mensaje desde tu portfolio">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="text" name="_honey" class="visualmente-oculto" tabindex="-1" autocomplete="off">
+
+            <div class="campo-formulario">
+                <label for="nombre-contacto">Nombre</label>
+                <input type="text" id="nombre-contacto" name="name" required autocomplete="name">
+            </div>
+
+            <div class="campo-formulario">
+                <label for="email-contacto">Tu email</label>
+                <input type="email" id="email-contacto" name="email" required autocomplete="email">
+            </div>
+
+            <div class="campo-formulario">
+                <label for="mensaje-contacto">Mensaje</label>
+                <textarea id="mensaje-contacto" name="message" rows="4" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-animado" id="boton-enviar-formulario">
+                Enviar mensaje
+            </button>
+
+            <p class="estado-formulario" id="estado-formulario" role="status" aria-live="polite"></p>
+        </form>
+
+        <p class="separador-contacto">o si lo prefieres:</p>
+
+        <div class="enlaces-contacto">
+            <a href="https://www.canva.com/design/DAG9UHRtRh0/IJy6CFw5fuWeVTOSJPLXEQ/view" target="_blank" rel="noopener noreferrer" class="btn btn-secundario btn-animado">
+                Ver Portfolio en Canva
+            </a>
+            <a href="https://www.linkedin.com/in/jonatanmariscalbarrios" target="_blank" rel="noopener noreferrer" class="btn btn-secundario btn-animado">
+                Ver Perfil de LinkedIn
+            </a>
+        </div>
+
+        <button type="button" class="boton-copiar-email" id="boton-copiar-email" data-email="jonathan.barrios_@outlook.es">
+            <span id="texto-copiar-email">jonathan.barrios_@outlook.es · copiar</span>
+        </button>
+
+        <div class="datos-contacto-extra">
+            <span>Comunidad de Madrid</span>
+            <span aria-hidden="true">·</span>
+            <span>Teletrabajo, híbrido o presencial</span>
+            <span aria-hidden="true">·</span>
+            <span>Disponibilidad inmediata</span>
+        </div>
+
+    </footer>
+
+
+    <!-- ================================================================
+         JAVASCRIPT — BUSCADOR
+         ================================================================ -->
+
+    <button type="button" id="boton-scroll-arriba" class="boton-scroll-arriba" aria-label="Volver arriba" title="Volver arriba">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="12" y1="19" x2="12" y2="5"></line>
+            <polyline points="6 11 12 5 18 11"></polyline>
+        </svg>
+    </button>
+
+    <div class="visor-imagen" id="visor-imagen" role="dialog" aria-modal="true" aria-hidden="true">
+        <button type="button" class="visor-cerrar" id="visor-cerrar" aria-label="Cerrar imagen ampliada">&times;</button>
+        <img id="visor-imagen-img" src="" alt="">
+    </div>
+
+    <script>
+        function filtrarContenido() {
+            const input = document.getElementById('buscador').value.trim().toLowerCase();
+            const tarjetas = document.querySelectorAll('.tarjeta-enlace');
+            const mensajeSinResultados = document.getElementById('mensaje-sin-resultados');
+            let visibles = 0;
+
+            tarjetas.forEach((tarjeta) => {
+                const textoTarjeta = tarjeta.innerText.toLowerCase();
+                const coincide = textoTarjeta.includes(input);
+                tarjeta.style.display = coincide ? 'flex' : 'none';
+                if (coincide) visibles++;
+            });
+
+            mensajeSinResultados.hidden = visibles !== 0;
+        }
+
+        // Copiar el email al portapapeles (alternativa si el enlace
+        // mailto: no abre nada porque no hay cliente de correo configurado)
+        const botonCopiarEmail = document.getElementById('boton-copiar-email');
+        if (botonCopiarEmail) {
+            botonCopiarEmail.addEventListener('click', async () => {
+                const email = botonCopiarEmail.dataset.email;
+                const texto = document.getElementById('texto-copiar-email');
+                try {
+                    await navigator.clipboard.writeText(email);
+                    texto.textContent = '¡Correo copiado!';
+                } catch {
+                    texto.textContent = email;
+                }
+                setTimeout(() => {
+                    texto.textContent = `${email} · copiar`;
+                }, 2200);
+            });
+        }
+
+        // Aparición progresiva de tarjetas y secciones al hacer scroll
+        const prefiereMenosMovimiento = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+        if (!prefiereMenosMovimiento && 'IntersectionObserver' in window) {
+            const observador = new IntersectionObserver((entradas) => {
+                entradas.forEach((entrada) => {
+                    if (entrada.isIntersecting) {
+                        entrada.target.classList.add('visible');
+                        observador.unobserve(entrada.target);
+                    }
+                });
+            }, { threshold: 0.15 });
+
+            document.querySelectorAll('.revelar').forEach((el) => observador.observe(el));
+        } else {
+            document.querySelectorAll('.revelar').forEach((el) => el.classList.add('visible'));
+        }
+
+        // Foco de luz que sigue al cursor por TODA la página, y ligero
+        // parallax del fondo animado en la misma dirección
+        const focoCursor = document.querySelector('.foco-cursor');
+        if (focoCursor && !prefiereMenosMovimiento && window.matchMedia('(hover: hover)').matches) {
+            window.addEventListener('pointermove', (e) => {
+                document.documentElement.style.setProperty('--x', `${e.clientX}px`);
+                document.documentElement.style.setProperty('--y', `${e.clientY}px`);
+
+                const px = (e.clientX / window.innerWidth) - 0.5;
+                const py = (e.clientY / window.innerHeight) - 0.5;
+                document.documentElement.style.setProperty('--px', px.toFixed(3));
+                document.documentElement.style.setProperty('--py', py.toFixed(3));
+            });
+        }
+
+        // Botón flotante de "volver arriba"
+        const botonArriba = document.getElementById('boton-scroll-arriba');
+        if (botonArriba) {
+            window.addEventListener('scroll', () => {
+                botonArriba.classList.toggle('visible', window.scrollY > 420);
+            });
+            botonArriba.addEventListener('click', () => {
+                window.scrollTo({ top: 0, behavior: prefiereMenosMovimiento ? 'auto' : 'smooth' });
+            });
+        }
+
+        // Visor de imágenes a pantalla completa (clic en cualquier foto de galería)
+        const visorImagen = document.getElementById('visor-imagen');
+        const visorImagenImg = document.getElementById('visor-imagen-img');
+        const visorCerrar = document.getElementById('visor-cerrar');
+
+        function abrirVisor(src, alt) {
+            if (!visorImagen) return;
+            visorImagenImg.src = src;
+            visorImagenImg.alt = alt || '';
+            visorImagen.classList.add('visible');
+            visorImagen.setAttribute('aria-hidden', 'false');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function cerrarVisor() {
+            if (!visorImagen) return;
+            visorImagen.classList.remove('visible');
+            visorImagen.setAttribute('aria-hidden', 'true');
+            document.body.style.overflow = '';
+        }
+
+        document.querySelectorAll('.tarjeta-galeria img').forEach((img) => {
+            img.addEventListener('click', () => abrirVisor(img.src, img.alt));
+        });
+
+        if (visorCerrar) visorCerrar.addEventListener('click', cerrarVisor);
+        if (visorImagen) {
+            visorImagen.addEventListener('click', (e) => {
+                if (e.target === visorImagen) cerrarVisor();
+            });
+        }
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') cerrarVisor();
+        });
+
+        // Formulario de contacto: envía el mensaje por email de verdad,
+        // funcione o no un cliente de correo en el ordenador de quien escribe
+        const formularioContacto = document.getElementById('formulario-contacto');
+        if (formularioContacto) {
+            formularioContacto.addEventListener('submit', async (e) => {
+                e.preventDefault();
+                const estado = document.getElementById('estado-formulario');
+                const boton = document.getElementById('boton-enviar-formulario');
+                const datos = new FormData(formularioContacto);
+
+                boton.disabled = true;
+                boton.textContent = 'Enviando...';
+                estado.classList.remove('exito', 'error');
+                estado.textContent = '';
+
+                try {
+                    const respuesta = await fetch('https://formsubmit.co/ajax/jonathan.barrios_@outlook.es', {
+                        method: 'POST',
+                        headers: { 'Accept': 'application/json' },
+                        body: datos
+                    });
+
+                    if (!respuesta.ok) throw new Error('Fallo en el envío');
+
+                    estado.textContent = '¡Mensaje enviado! Te responderé lo antes posible.';
+                    estado.classList.add('exito');
+                    formularioContacto.reset();
+                } catch (error) {
+                    estado.textContent = 'No se pudo enviar. Escríbeme directamente a jonathan.barrios_@outlook.es.';
+                    estado.classList.add('error');
+                } finally {
+                    boton.disabled = false;
+                    boton.textContent = 'Enviar mensaje';
+                }
+            });
+        }
+
+        // Barra de progreso de lectura (scroll)
+        const barraProgreso = document.getElementById('barra-progreso');
+        if (barraProgreso) {
+            window.addEventListener('scroll', () => {
+                const alto = document.documentElement.scrollHeight - window.innerHeight;
+                const progreso = alto > 0 ? (window.scrollY / alto) * 100 : 0;
+                barraProgreso.style.width = progreso + '%';
+            });
+        }
+
+        // Contadores animados de las cifras del hero
+        const numeros = document.querySelectorAll('.stat-numero');
+        if (numeros.length && !prefiereMenosMovimiento && 'IntersectionObserver' in window) {
+            const observadorNumeros = new IntersectionObserver((entradas) => {
+                entradas.forEach((entrada) => {
+                    if (!entrada.isIntersecting) return;
+                    const el = entrada.target;
+                    const destino = parseFloat(el.dataset.countTo);
+                    const decimales = parseInt(el.dataset.decimales || '0', 10);
+                    const prefijo = el.dataset.prefijo || '';
+                    const duracion = 1200;
+                    const inicio = performance.now();
+
+                    function paso(ahora) {
+                        const t = Math.min((ahora - inicio) / duracion, 1);
+                        const facilitado = 1 - Math.pow(1 - t, 3);
+                        const valor = destino * facilitado;
+                        el.textContent = prefijo + valor.toLocaleString('es-ES', {
+                            minimumFractionDigits: decimales,
+                            maximumFractionDigits: decimales
+                        });
+                        if (t < 1) requestAnimationFrame(paso);
+                    }
+                    requestAnimationFrame(paso);
+                    observadorNumeros.unobserve(el);
+                });
+            }, { threshold: 0.5 });
+
+            numeros.forEach((el) => observadorNumeros.observe(el));
+        } else if (numeros.length) {
+            numeros.forEach((el) => {
+                const destino = parseFloat(el.dataset.countTo);
+                const decimales = parseInt(el.dataset.decimales || '0', 10);
+                const prefijo = el.dataset.prefijo || '';
+                el.textContent = prefijo + destino.toLocaleString('es-ES', { minimumFractionDigits: decimales, maximumFractionDigits: decimales });
+            });
+        }
+    </script>
+
+</body>
+</html>
