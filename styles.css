@@ -454,6 +454,50 @@ input:focus-visible {
     font-size: 0.82rem;
 }
 
+/* Compartir portfolio */
+.compartir-portfolio {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.compartir-portfolio p {
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    color: var(--text-secondary);
+    margin-bottom: 12px;
+}
+
+.compartir-iconos {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.compartir-iconos a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 50%;
+    color: var(--text-primary);
+    transition: all 0.2s ease;
+}
+
+.compartir-iconos a:hover {
+    border-color: var(--accent-green);
+    color: var(--accent-green);
+    transform: translateY(-2px);
+}
+
+.compartir-iconos svg {
+    width: 16px;
+    height: 16px;
+}
+
 .boton-copiar-email {
     display: inline-block;
     margin-top: 16px;
